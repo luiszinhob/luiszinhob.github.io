@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Confeitaria Doce Teste</title>
+  <link rel="stylesheet" href="style.css" />
+  <meta name="description" content="Confeitaria Doce Teste — bolos, docinhos e encomendas" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container">
+      <h1 class="brand">Confeitaria Doce Teste</h1>
+      <nav class="nav">
+        <a href="#home">Home</a>
+        <a href="#produtos">Produtos</a>
+        <a href="#sobre">Sobre</a>
+        <a href="#contato">Contato</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="home" class="hero">
+    <div class="container hero-inner">
+      <div>
+        <h2>Sabores que encantam</h2>
+        <p>Bolos artesanais, doces finos e encomendas personalizadas para qualquer ocasião.</p>
+        <a class="btn" href="#contato">Fazer encomenda</a>
+      </div>
+    </div>
+  </main>
+
+  <section id="produtos" class="container section">
+    <h3>Produtos</h3>
+    <div class="grid">
+      <article class="card">
+        <h4>Bolo de Chocolate</h4>
+        <p>Massas macias com recheio de brigadeiro.</p>
+      </article>
+      <article class="card">
+        <h4>Doces Finos</h4>
+        <p>Brigadeiros, trufas e doces gourmets.</p>
+      </article>
+      <article class="card">
+        <h4>Encomendas</h4>
+        <p>Personalizamos bolos para festas e eventos.</p>
+      </article>
+    </div>
+  </section>
+
+  <section id="sobre" class="container section">
+    <h3>Sobre</h3>
+    <p>Somos uma confeitaria localizada na cidade X, especializados em receitas artesanais feitas com carinho.</p>
+  </section>
+
+  <section id="contato" class="container section contact">
+    <h3>Contato</h3>
+    <p>Encomendas e orçamentos: <strong>(11) 9XXXX-XXXX</strong> — ou envie um e-mail: <a href="mailto:contato@confeitaria.com">contato@confeitaria.com</a></p>
+  </section>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>© <span id="ano"></span> Confeitaria Doce Teste — Projeto de faculdade</p>
+    </div>
+  </footer>
+
+  <script>
+    document.getElementById('ano').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
